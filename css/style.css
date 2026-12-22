@@ -373,3 +373,9 @@ p{margin:0 0 1em;text-wrap:pretty}
 .ic-wa{color:#25D366}
 .btn-verm .ic-wa,.bf-wa .ic-wa,.btn-topo .ic-wa{background:#fff;border-radius:50%;padding:3px;width:1.75em;height:1.75em;box-sizing:border-box}
 .btn-branco .ic-wa{width:1.45em;height:1.45em}
+/* recarga de carro elétrico */
+.artigo-corpo .obras-wrap{margin:0 0 1.2em}
+.artigo-corpo .obras td,.artigo-corpo .obras th{line-height:1.5}
+.ev-foto img{aspect-ratio:4/5}
+.ev-acoes{margin:24px 0 8px}
+@media (max-width:639px){.galeria .tag-tipo{display:none}}
