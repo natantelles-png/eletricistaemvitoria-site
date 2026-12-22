@@ -1,6 +1,6 @@
 # Elétrica Conexão Vix: texto completo
 
-> Conteúdo das páginas do site em texto simples, gerado a partir do HTML publicado em https://eletricistaemvitoria.com.br/. Atualizado em 2026-11-11.
+> Conteúdo das páginas do site em texto simples, gerado a partir do HTML publicado em https://eletricistaemvitoria.com.br/. Atualizado em 2026-12-22.
 
 ## Dados do negócio
 - Nome: Elétrica Conexão Vix
@@ -229,13 +229,16 @@ Sim. Planejamos os pontos de energia e a distribuição elétrica temporária pa
 P: Vocês fazem manutenção preventiva e corretiva por contrato?
 Sim. O contrato tem valor fixo mensal e visitas regulares de inspeção, com atendimento corretivo quando algo falha, inclusive à noite e em feriados.
 
+P: Vocês adequam a garagem à NT 23 para recarga de carro elétrico?
+Sim. Avaliamos os pontos existentes e fazemos a parte elétrica: circuito exclusivo, DR, DPS, aterramento, desligamento manual e identificação. Os itens básicos da NT 23/2026 do Corpo de Bombeiros do ES têm prazo até 9 de março de 2027 em prédios existentes.
+
 ### Leia também
 
 ### Manutenção elétrica em condomínio: checklist do síndico
 O condomínio deve manter um programa de manutenção com registros (ABNT NBR 5674), revisar quadros e circuitos e inspecionar o para-raios (SPDA) com relatório. A nova NR-10, publicada em junho de 2026, entra em vigor um ano depois e passa a exigir DR em circuitos de edificações não residenciais.
 
-### Projeto elétrico e de iluminação com arquitetos e engenheiros: como funciona na obra
-Como o eletricista trabalha com o projeto de arquitetos e engenheiros: compatibilização, quadro de cargas, iluminação, execução por etapas e entrega.
+### NT 23 dos Bombeiros do ES: o que muda na recarga de carro elétrico na garagem do prédio
+NT 23/2026 do Corpo de Bombeiros do ES: quem precisa cumprir, prazo de março de 2027, wallbox ou tomada e checklist para a garagem do condomínio.
 
 ### Carregador de carro elétrico no prédio: o que diz a lei do ES e a NBR 17019
 No Espírito Santo, a Lei 12.857/2026 garante ao morador instalar, por conta própria, um carregador na sua vaga, com comunicação prévia ao condomínio, instalação por profissional habilitado e respeito às normas da ABNT e da distribuidora. O condomínio pode definir padrões técnicos, mas só pode recusar com justificativa técnica ou de segurança documentada.
@@ -243,17 +246,37 @@ No Espírito Santo, a Lei 12.857/2026 garante ao morador instalar, por conta pr�
 ### Peça uma proposta para o seu local.
 Conte o que precisa, o endereço e o prazo.
 
-## Instalação de carregador de carro elétrico
+## Instalação de carregador de carro elétrico em Vitória
 URL: https://eletricistaemvitoria.com.br/carregador-veicular/
-Resposta rápida: Instalamos carregador de carro elétrico em casa, condomínio, empresa ou estacionamento. Avaliamos o quadro e a capacidade disponível, dimensionamos o circuito dedicado com proteções, instalamos e testamos, conforme a ABNT NBR 17019 e a NBR 5410. Não há preço de tabela: a proposta vem depois da avaliação.
-Avaliamos o seu quadro, dimensionamos o circuito dedicado e instalamos com testes, em casa, condomínio, empresa ou estacionamento.
+Resposta rápida: A Elétrica Conexão Vix instala wallbox e tomada para carro elétrico em Vitória, Vila Velha e Serra. Atendemos casa, condomínio, empresa e estacionamento. Avaliamos o quadro, dimensionamos o circuito dedicado com proteções, instalamos e testamos, conforme a NBR 17019 e a NBR 5410. O valor vem depois da avaliação.
+Wallbox, tomada dedicada e estação de recarga em casa, condomínio, empresa ou estacionamento. Avaliamos o quadro, dimensionamos o circuito e entregamos testado.
 - Avaliação do quadro e da capacidade disponível
-- Circuito dedicado e proteções
+- Wallbox ou tomada em circuito dedicado
 - Instalação e testes
 - Conforme a ABNT NBR 17019 e a NBR 5410
 
 ### Instalação de carregador para veículos elétricos
 Residências, condomínios, empresas e estacionamentos comerciais.
+
+### Tomada ou wallbox: qual instalar
+Depende de onde o carro fica, de quanto você roda por dia e do que o quadro aguenta.
+Tempo calculado com 40 kWh e cerca de 10% de perdas. Varia com a bateria e o limite de recarga do carro.
+Como instalar tomada para carro elétrico
+
+### No prédio: lei do ES e NT 23 dos Bombeiros
+A Lei 12.857/2026 garante ao morador instalar o carregador na própria vaga, por sua conta. A NT 23/2026 do Corpo de Bombeiros define como o ponto deve ser feito nos prédios sujeitos a ela:
+- Dentro da edificação, só wallbox ou carregador rápido
+- Circuito exclusivo com disjuntor, DR, DPS e aterramento
+- Desligamento manual a até 5 metros e placa de sinalização
+- Itens básicos em prédios existentes até 9 de março de 2027
+Ver o checklist da NT 23
+
+### Em casa: o quadro aguenta?
+Um wallbox de 7 kW puxa cerca de 32 A durante horas. Antes de instalar, somamos as cargas da casa e indicamos o caminho:
+- Instalar direto, quando há folga no quadro
+- Limitar a corrente ou usar controle automático de carga
+- Pedir aumento de carga à EDP, quando a entrada não suporta
+Quando pedir aumento de carga à EDP
 
 ### Como fazemos
 - Avaliação: verificamos o quadro, a capacidade disponível, o percurso e as condições para alimentar o carregador.
@@ -271,7 +294,7 @@ P: Qual norma vale para a instalação de carregador veicular?
 A ABNT NBR 17019, publicada em 2022, usada junto com a NBR 5410, de instalações elétricas de baixa tensão.
 
 P: Posso instalar o carregador na garagem do condomínio?
-Em geral é preciso comunicar o condomínio. Orientamos o que o síndico costuma pedir e adequamos a instalação à infraestrutura do prédio.
+Sim. No ES, a Lei 12.857/2026 garante a instalação na vaga privativa, por conta do morador, com comunicação prévia ao condomínio. O ponto deve seguir a NT 23/2026 do Corpo de Bombeiros quando o prédio está sujeito a ela.
 
 P: Quanto custa instalar um carregador?
 Depende do equipamento, da distância até o quadro e da capacidade da instalação. Enviamos a proposta depois da avaliação.
@@ -284,16 +307,37 @@ Não ligue o carregador em qualquer tomada. Antes da recarga, é preciso verific
 Na Elétrica Conexão Vix, avaliamos a instalação com base na ABNT NBR 5410 e, quando necessário, instalamos uma tomada dedicada, com cabos e proteção dimensionados para esse uso.
 Na hora de carregar, use o carregador indicado pelo fabricante e siga as orientações de recarga da bateria.
 
-### Leia também
+P: Vocês instalam tomada para carregar carro elétrico?
+Sim. Instalamos ponto de 220 V em circuito exclusivo, com tomada de 20 A ou industrial de 32 A, conforme o carregador. Dentro da garagem de prédio sujeito à NT 23, o caminho é o wallbox.
 
-### Carregar carro elétrico em tomada comum ou em wallbox? O que muda na segurança
-Dá para carregar carro elétrico em tomada comum? Entenda a diferença entre carregador portátil e wallbox, os riscos, o mínimo de segurança e as regras em condomínio.
+P: Já comprei o wallbox. Vocês só instalam?
+Sim. Mande a marca, o modelo e as fotos do quadro e da vaga. Conferimos se o equipamento combina com a sua instalação antes de começar.
+
+P: Preciso pedir aumento de carga à EDP?
+Só quando a entrada de energia não suporta o carregador junto com o resto da casa, ou quando a ligação tem uma fase só. A avaliação mostra isso antes da compra do equipamento.
+
+### Guia da recarga de carro elétrico
+
+### Instalar tomada para carregar carro elétrico: 20 A, industrial de 32 A e o que muda no circuito
+Vai instalar tomada para carregar carro elétrico? Veja a diferença entre 20 A e industrial de 32 A, o circuito certo e quando a tomada não é aceita.
+
+### Meu quadro aguenta um wallbox? Quando pedir aumento de carga à EDP no ES
+Saiba se o seu quadro aguenta um wallbox de 7 kW, quando pedir aumento de carga à EDP no Espírito Santo e como evitar a troca do padrão de entrada.
+
+### NT 23 dos Bombeiros do ES: o que muda na recarga de carro elétrico na garagem do prédio
+NT 23/2026 do Corpo de Bombeiros do ES: quem precisa cumprir, prazo de março de 2027, wallbox ou tomada e checklist para a garagem do condomínio.
+
+### Carregador de carro elétrico no prédio: o que diz a lei do ES e a NBR 17019
+No Espírito Santo, a Lei 12.857/2026 garante ao morador instalar, por conta própria, um carregador na sua vaga, com comunicação prévia ao condomínio, instalação por profissional habilitado e respeito às normas da ABNT e da distribuidora. O condomínio pode definir padrões técnicos, mas só pode recusar com justificativa técnica ou de segurança documentada.
 
 ### Quanto custa instalar carregador de carro elétrico em casa? O que entra no orçamento
 O que faz o preço da instalação de carregador de carro elétrico mudar: distância do quadro, potência, cabos, proteções, obra e condomínio. Veja como pedir um orçamento certo.
 
 ### Tempo de recarga do carro elétrico em casa: potência do wallbox, 7 kW e o que o quadro aguenta
 Quanto tempo leva para carregar um carro elétrico em casa? Veja a conta do tempo de recarga, as potências do wallbox e o que o quadro e a fiação precisam suportar.
+
+### Carregar carro elétrico em tomada comum ou em wallbox? O que muda na segurança
+Dá para carregar carro elétrico em tomada comum? Entenda a diferença entre carregador portátil e wallbox, os riscos, o mínimo de segurança e as regras em condomínio.
 
 ### Quer carregar seus veículos elétricos em casa?
 Conte onde vai instalar e mande fotos do quadro e da vaga.
@@ -358,8 +402,8 @@ Fale com a gente antes de começar.
 
 ## Carregador de carro elétrico no prédio: o que diz a lei do ES e a NBR 17019
 URL: https://eletricistaemvitoria.com.br/blog/carregador-carro-eletrico-condominio-es/
-Publicado em 2026-11-03, atualizado em 2026-11-03.
-Por equipe Elétrica Conexão Vix · 3 de novembro de 2026 · 6 min de leitura
+Publicado em 2026-11-03, atualizado em 2026-12-22.
+Por equipe Elétrica Conexão Vix · 3 de novembro de 2026 · atualizado em 22 de dezembro de 2026 · 6 min de leitura
 Resposta rápida
 No Espírito Santo, a Lei 12.857/2026 garante ao morador instalar, por conta própria, um carregador na sua vaga, com comunicação prévia ao condomínio, instalação por profissional habilitado e respeito às normas da ABNT e da distribuidora. O condomínio pode definir padrões técnicos, mas só pode recusar com justificativa técnica ou de segurança documentada.
 
@@ -371,7 +415,7 @@ A convenção pode definir a forma de comunicação, os padrões técnicos e a r
 A ABNT NBR 17019, de 2022, trata das instalações para recarga de veículos elétricos. Cada ponto de recarga precisa de circuito exclusivo saindo do quadro, com disjuntor e DR. O DR deve ser do tipo B na instalação, ou do tipo A quando o carregador já tem detecção de corrente contínua. O DR tipo AC não deve ser usado.
 
 ### Corpo de Bombeiros
-O Corpo de Bombeiros do Espírito Santo publicou em 2026 uma norma técnica sobre recarga de veículos elétricos em garagens. Prédios com AVCB devem considerar essa norma ao planejar os pontos de recarga.
+A Norma Técnica 23/2026 do Corpo de Bombeiros do Espírito Santo define a segurança dos pontos de recarga em garagens. Dentro da edificação, ela só admite wallbox ou carregador rápido, e pede circuito exclusivo, desligamento manual a até 5 metros e sinalização. Prédios existentes têm até 9 de março de 2027 para os itens básicos. Veja quem precisa cumprir e o checklist em NT 23 dos Bombeiros do ES.
 
 ### Passo a passo para instalar na sua vaga
 - Levantamento da carga disponível na sua unidade e no prédio.
@@ -387,7 +431,7 @@ Pela lei, a instalação é às custas do morador. A forma de cobrar o consumo f
 Vale fazer um estudo de carga da garagem, colocar um padrão técnico na convenção e tratar a instalação como reforma, seguindo a NBR 16280 (gestão de reformas) e a NBR 5410. Assim, cada pedido de morador segue o mesmo caminho e o prédio não fica sobrecarregado.
 
 ### Em casa: carregador na garagem
-As exigências de circuito exclusivo e DR são as mesmas. Se a carga da casa aumentar muito, pode ser preciso consultar a EDP sobre o padrão de entrada.
+As exigências de circuito exclusivo e DR são as mesmas. Se a carga da casa aumentar muito, pode ser preciso pedir aumento de carga à EDP.
 Vai instalar carregador na sua vaga? Fazemos o levantamento de carga e a documentação para o síndico.
 
 ### Perguntas frequentes
@@ -402,7 +446,7 @@ P: Qual DR usar no carregador?
 Conforme a NBR 17019: tipo B na instalação, ou tipo A se o carregador já tiver proteção contra corrente contínua. Nunca tipo AC.
 
 P: Posso carregar o carro numa tomada comum?
-Para recarga regular, o recomendado é um ponto dedicado com circuito exclusivo e proteções. Uma tomada comum compartilhada pode sobrecarregar o circuito.
+Dentro de prédio sujeito à NT 23/2026 do Corpo de Bombeiros do ES, não: só são admitidos wallbox ou carregador rápido. Em casa, a recarga em tomada pede um ponto dedicado, com circuito exclusivo e proteções.
 
 ### Fontes
 - Lei estadual 12.857/2026 (ES), LegisWeb
@@ -422,8 +466,8 @@ O condomínio deve manter um programa de manutenção com registros (ABNT NBR 56
 
 ## Carregar carro elétrico em tomada comum ou em wallbox? O que muda na segurança
 URL: https://eletricistaemvitoria.com.br/blog/carregar-carro-eletrico-em-tomada-comum-ou-wallbox/
-Publicado em 2026-11-11, atualizado em 2026-11-11.
-Por equipe Elétrica Conexão Vix · 11 de novembro de 2026 · 6 min de leitura
+Publicado em 2026-11-11, atualizado em 2026-12-22.
+Por equipe Elétrica Conexão Vix · 11 de novembro de 2026 · atualizado em 22 de dezembro de 2026 · 6 min de leitura
 Resposta rápida
 Dá para carregar em tomada comum com o carregador portátil, mas ela foi pensada para uso curto, e a recarga mantém o circuito sob carga por horas. O wallbox, em circuito dedicado e com proteções, é a opção mais segura. Antes de qualquer das duas, um eletricista deve avaliar fiação e disjuntor.
 
@@ -431,7 +475,7 @@ Dá para carregar em tomada comum com o carregador portátil, mas ela foi pensad
 Há duas formas comuns de recarregar em casa. O carregador portátil é o cabo, geralmente fornecido com o carro, que tem uma caixa de controle e plugue de tomada (conhecido como modo 2). O wallbox é um carregador fixo na parede, ligado a um circuito próprio, com mais proteções e potência (modo 3). O portátil não substitui o wallbox, que reúne mais recursos de proteção.
 
 ### Por que a tomada comum é o ponto fraco
-A tomada de casa foi pensada para uso de minutos, e a recarga de um carro elétrico mantém a corrente alta por horas. Conexões frouxas, tomada velha, fiação fina ou sem aterramento esquentam com o tempo. Muitas vezes a tomada existente não serve, e a solução é instalar um wallbox. Alguns condomínios e órgãos de segurança contra incêndio fazem restrições a carregador ligado em tomada em garagem coletiva, então vale conferir as regras do seu prédio.
+A tomada de casa foi pensada para uso de minutos, e a recarga de um carro elétrico mantém a corrente alta por horas. Conexões frouxas, tomada velha, fiação fina ou sem aterramento esquentam com o tempo. Muitas vezes a tomada existente não serve, e a solução é instalar um wallbox. No Espírito Santo, a NT 23/2026 do Corpo de Bombeiros não admite carregador ligado em tomada dentro dos prédios sujeitos à norma.
 
 ### Se for usar tomada, o mínimo é isto
 - Circuito exclusivo para o carregador, sem dividir com outros aparelhos.
@@ -440,9 +484,10 @@ A tomada de casa foi pensada para uso de minutos, e a recarga de um carro elétr
 - Tomada de boa qualidade, em bom estado e firme, sem folga no plugue.
 - Nunca usar extensão, benjamin ou régua de tomadas.
 - Conferir se o plugue ou a tomada esquentam durante a recarga.
+Veja as opções de 20 A e 32 A em como instalar tomada para carro elétrico.
 
 ### Qual escolher
-O wallbox em circuito dedicado é a opção mais segura e costuma ser mais rápida. A tomada pode servir como solução provisória, desde que o circuito esteja adequado e tenha sido avaliado por um profissional. A instalação segue a ABNT NBR 17019, para locais de recarga de veículos elétricos, usada junto com a NBR 5410.
+O wallbox em circuito dedicado é a opção mais segura e costuma ser mais rápida. Em casa, a tomada pode servir como solução provisória, desde que o circuito esteja adequado e tenha sido avaliado por um profissional. A instalação segue a ABNT NBR 17019, para locais de recarga de veículos elétricos, usada junto com a NBR 5410.
 
 ### E no condomínio?
 Em geral é preciso comunicar o condomínio, e o prédio pode pedir responsável técnico e estudo de carga. Leia também o nosso artigo sobre carregador de carro elétrico em condomínio.
@@ -796,6 +841,74 @@ Choquinho em torneira, chuveiro ou geladeira indica fuga de corrente. Entenda o 
 ### Quanto custa um eletricista? O que faz o valor mudar
 Visita, troca de tomada, urgência à noite, material e responsabilidade técnica: veja o que entra no preço de um eletricista e como comparar orçamentos.
 
+## Instalar tomada para carregar carro elétrico: 20 A, industrial de 32 A e o que muda no circuito
+URL: https://eletricistaemvitoria.com.br/blog/instalar-tomada-para-carregar-carro-eletrico/
+Publicado em 2026-12-22, atualizado em 2026-12-22.
+Por equipe Elétrica Conexão Vix · 22 de dezembro de 2026 · 6 min de leitura
+Resposta rápida
+Para carregar carro elétrico na tomada, instale um ponto de 220 V em circuito exclusivo, com aterramento, disjuntor e DR. A tomada de 20 A serve ao carregador portátil ajustado em até 16 A. Para carregar em 32 A, use tomada industrial. Em garagem interna de prédio sujeito à NT 23 dos Bombeiros do ES, a tomada não é aceita: use wallbox.
+
+### Qual tomada usar para carregar carro elétrico
+Quem manda é a corrente do carregador portátil, que vem escrita na etiqueta do aparelho. A tomada, o fio e o disjuntor precisam suportar essa corrente durante horas seguidas.
+Conta nossa: 40 kWh divididos pela potência, mais cerca de 10% de perdas. O tempo real depende da bateria e do limite de recarga do seu carro.
+
+### Em Vitória, confira se a tomada é de 127 V ou 220 V
+A EDP atende a maior parte do Espírito Santo em 127/220 V. Por isso, muita tomada comum de casa é de 127 V. Nela, o mesmo carregador em 16 A entrega cerca de 2 kW, e os 40 kWh da tabela passam de 20 horas.
+O ponto para o carro deve ser de 220 V. Se a sua ligação tem só uma fase, não há 220 V disponível no quadro e é preciso mudar a entrada de energia. Explicamos isso em quando pedir aumento de carga à EDP.
+
+### O que é a tomada industrial de 32 A
+É a tomada redonda, em geral azul no modelo de 220 V, do padrão IEC 60309. Os pinos são mais grossos e o encaixe é firme, feito para corrente alta por muito tempo. Muitos carregadores portáteis de 7 kW já vêm com esse plugue.
+Ligar um desses numa tomada de 20 A por meio de adaptador é um erro perigoso: se o aparelho puxar 32 A, a tomada e o fio esquentam além do limite.
+
+### O que o circuito da tomada precisa ter
+- Circuito exclusivo: um cabo que sai do quadro e alimenta só o ponto do carro.
+- Cabo dimensionado: a bitola depende da corrente, da distância até o quadro e de como o cabo é instalado. Em 32 A, o cálculo costuma partir de 6 mm² e sobe em percursos longos.
+- Disjuntor compatível com o cabo: ele protege a fiação. Aumentar o disjuntor sem trocar o cabo é risco de incêndio.
+- DR adequado: do tipo A ou B, conforme o carregador. O tipo AC não serve para veículo elétrico.
+- DPS e aterramento: protegem contra surtos e choque. Sem terra, muitos carregadores nem iniciam a recarga.
+- Proteção contra chuva: caixa e tomada próprias para área externa, quando a vaga é descoberta.
+
+### No prédio, a regra é outra
+A Norma Técnica 23/2026 do Corpo de Bombeiros do ES só admite, dentro das edificações a que se aplica, os modos de recarga 3 e 4. Isso quer dizer wallbox ou carregador rápido. O carregador portátil ligado em tomada é modo 2 e só é admitido em área externa, com sinalização e proteção contra o tempo.
+Casas ficam fora da obrigação, assim como prédios só residenciais de até 9 metros de altura e 900 m². Para eles, a norma vale como recomendação. Veja os detalhes em NT 23: regras para recarga na garagem.
+
+### Tomada ou wallbox: como decidir
+- A tomada de 20 A basta se você mora em casa, roda pouco e o carro fica parado a noite toda.
+- A tomada industrial de 32 A faz sentido se você já tem um portátil de 7 kW e quer levá-lo em viagens.
+- O wallbox é a melhor escolha para recarga diária, para prédio e para quem quer programar horário e limitar a corrente.
+Se pretende trocar para wallbox depois, avise antes da obra: dá para deixar o cabo e o eletroduto já dimensionados.
+Quer uma tomada pronta para o carro elétrico? Mande fotos do quadro e da vaga.
+
+### Perguntas frequentes
+
+P: Posso ligar o carregador do carro na tomada do ar-condicionado ou do chuveiro?
+Não. O ponto do carro precisa de circuito exclusivo. Dividir o circuito soma as correntes e pode aquecer os cabos ou desarmar o disjuntor.
+
+P: Que fio usar na tomada de 32 A para carro elétrico?
+O cálculo costuma partir de 6 mm² em cobre, mas a distância, o tipo de instalação e a temperatura podem exigir bitola maior. Quem define é o eletricista, depois de ver o percurso.
+
+P: Posso usar adaptador de 32 A para 20 A?
+Só se o carregador reduzir a corrente para o limite da tomada, como previsto pelo fabricante. Adaptador improvisado com o carregador em 32 A sobrecarrega a tomada e o fio.
+
+P: Posso instalar tomada para carro elétrico na garagem do prédio?
+Em garagem interna de prédio sujeito à NT 23/2026 do Corpo de Bombeiros do ES, não: só são admitidos wallbox ou carregador rápido. Em área externa, a tomada é admitida com sinalização e proteção contra intempéries.
+
+### Fontes
+- Norma Técnica 23/2026, Corpo de Bombeiros do ES (PDF)
+- Padrão de fornecimento em baixa tensão, EDP Espírito Santo (PDF)
+- Tomada para carro elétrico: 20 A e industrial, Engehall
+
+### Outros artigos
+
+### Meu quadro aguenta um wallbox? Quando pedir aumento de carga à EDP no ES
+Saiba se o seu quadro aguenta um wallbox de 7 kW, quando pedir aumento de carga à EDP no Espírito Santo e como evitar a troca do padrão de entrada.
+
+### Carregar carro elétrico em tomada comum ou em wallbox? O que muda na segurança
+Dá para carregar carro elétrico em tomada comum? Entenda a diferença entre carregador portátil e wallbox, os riscos, o mínimo de segurança e as regras em condomínio.
+
+### Tempo de recarga do carro elétrico em casa: potência do wallbox, 7 kW e o que o quadro aguenta
+Quanto tempo leva para carregar um carro elétrico em casa? Veja a conta do tempo de recarga, as potências do wallbox e o que o quadro e a fiação precisam suportar.
+
 ## Manutenção elétrica em condomínio: checklist do síndico
 URL: https://eletricistaemvitoria.com.br/blog/manutencao-eletrica-condominio-checklist/
 Publicado em 2026-11-03, atualizado em 2026-11-03.
@@ -868,6 +981,81 @@ Chuveiro que desarma o disjuntor quase sempre indica circuito subdimensionado (f
 
 ### Obra elétrica de loja em shopping: documentos, normas e etapas
 A obra elétrica de loja em shopping segue o manual técnico do empreendimento, a NBR 5410 e a NR-10, e precisa de responsável técnico com documento de responsabilidade (TRT ou ART). Os maiores riscos de atraso são projeto não aprovado, carga incompatível com o que o shopping libera e equipe sem documentação de segurança.
+
+## NT 23 dos Bombeiros do ES: o que muda na recarga de carro elétrico na garagem do prédio
+URL: https://eletricistaemvitoria.com.br/blog/nt-23-bombeiros-es-recarga-carro-eletrico-garagem/
+Publicado em 2026-12-22, atualizado em 2026-12-22.
+Por equipe Elétrica Conexão Vix · 22 de dezembro de 2026 · 6 min de leitura
+Resposta rápida
+A NT 23/2026 do Corpo de Bombeiros do ES regula a recarga de carro elétrico em garagens. Dentro do prédio, só aceita wallbox ou carregador rápido, com circuito exclusivo, DR, DPS, aterramento, desligamento manual a até 5 metros e sinalização. Prédios existentes têm até 9 de março de 2027 para cumprir esses itens básicos.
+
+### Quem precisa cumprir a NT 23
+A norma vale para edifícios-garagem, garagens de prédios residenciais, comerciais e industriais, e qualquer edificação com ponto de recarga instalado. Também alcança locais que guardam veículos, como concessionárias.
+Ela é só uma recomendação, sem obrigação, nestes casos:
+- casas (edificações exclusivamente unifamiliares);
+- prédios exclusivamente residenciais de até 9 metros de altura e 900 m²;
+- pontos usados apenas por bicicletas e patinetes elétricos;
+- estações em espaço público, como ruas e praças.
+
+### Prazos para o condomínio
+Quem renovar a licença do Corpo de Bombeiros antes de 2029 não precisa fazer a adequação completa de imediato, mas os itens básicos seguem o prazo de um ano.
+
+### Tomada na garagem: por que deixou de ser opção
+Dentro da edificação, a norma só admite os modos de recarga 3 e 4:
+- Modo 3: o wallbox, estação fixa com comunicação contínua com o carro.
+- Modo 4: o carregador rápido, em corrente contínua.
+O carregador portátil plugado em tomada é modo 2. Ele só é admitido em área externa, com placa de identificação e proteção contra chuva. A própria norma prefere que os pontos fiquem do lado de fora, quando possível.
+
+### Checklist dos itens básicos
+- Circuito exclusivo para cada estação, com disjuntor, DR e DPS.
+- Disjuntores identificados no quadro.
+- Aterramento em todas as estações.
+- Desligamento manual a no máximo 5 metros de cada estação, entre 0,90 m e 1,35 m do piso.
+- Desligamento geral no quadro principal, que corte todas as estações de uma vez.
+- Placa fotoluminescente a 1,80 m do piso, com letras maiúsculas de pelo menos 50 mm.
+- Localização: nada em corredor ou rota de fuga. Se o pavimento tem uma única saída, a vaga de recarga fica a pelo menos 5 metros dela.
+
+### Prédios maiores têm exigências extras
+Garagens de edificações com mais de 900 m² ou mais de 9 metros de altura também precisam de detecção e alarme de incêndio, chuveiros automáticos e controle de fumaça. Essa parte exige projeto de incêndio e entra no prazo de 2029 para prédios existentes.
+
+### Que documentos o condomínio deve guardar
+- documento de responsabilidade técnica da instalação, registrado no conselho do profissional;
+- laudo do sistema de recarga, no modelo do Anexo B da norma;
+- avaliação da capacidade elétrica do prédio, para saber se transformador, cabos e quadros suportam os carregadores.
+
+### A NT 23 não proíbe o carregador do morador
+No ES, a Lei 12.857/2026 garante ao condômino o direito de instalar o ponto na própria vaga, por sua conta. O condomínio pode definir o padrão técnico, e a NT 23 é uma boa base para ele. Veja o passo a passo em carregador de carro elétrico no prédio.
+Seu prédio tem ponto de recarga ou morador pedindo um? Avaliamos o que falta para a NT 23.
+
+### Perguntas frequentes
+
+P: A NT 23 vale para casa?
+Não como obrigação. Para edificações exclusivamente unifamiliares, a norma é apenas recomendação. As normas NBR 5410 e NBR 17019 continuam valendo para a instalação elétrica.
+
+P: Qual é o prazo para o prédio se adequar à NT 23?
+Prédios existentes têm até 9 de março de 2027 para os itens básicos, como proteção elétrica, desligamento manual e sinalização, e até 9 de março de 2029 para a adequação completa.
+
+P: Pode carregar carro elétrico na tomada da garagem do prédio?
+Dentro das edificações sujeitas à NT 23, não. São admitidos só os modos 3 e 4, ou seja, wallbox ou carregador rápido. Em área externa, a tomada é admitida com sinalização e proteção.
+
+P: Quem já tem wallbox instalado precisa mudar alguma coisa?
+Precisa conferir se há circuito exclusivo, DR, DPS, aterramento, desligamento manual a até 5 metros e placa. O que faltar deve ser corrigido até 9 de março de 2027.
+
+### Fontes
+- Norma Técnica 23/2026 e Portaria 746-R, Corpo de Bombeiros do ES (PDF)
+- Publicação da NT 23, Corpo de Bombeiros do ES
+- Lei estadual 12.857/2026 (ES), LegisWeb
+
+### Outros artigos
+
+### Carregador de carro elétrico no prédio: o que diz a lei do ES e a NBR 17019
+No Espírito Santo, a Lei 12.857/2026 garante ao morador instalar, por conta própria, um carregador na sua vaga, com comunicação prévia ao condomínio, instalação por profissional habilitado e respeito às normas da ABNT e da distribuidora. O condomínio pode definir padrões técnicos, mas só pode recusar com justificativa técnica ou de segurança documentada.
+
+### Instalar tomada para carregar carro elétrico: 20 A, industrial de 32 A e o que muda no circuito
+Vai instalar tomada para carregar carro elétrico? Veja a diferença entre 20 A e industrial de 32 A, o circuito certo e quando a tomada não é aceita.
+
+### Manutenção elétrica em condomínio: checklist do síndico
+O condomínio deve manter um programa de manutenção com registros (ABNT NBR 5674), revisar quadros e circuitos e inspecionar o para-raios (SPDA) com relatório. A nova NR-10, publicada em junho de 2026, entra em vigor um ano depois e passa a exigir DR em circuitos de edificações não residenciais.
 
 ## Obra elétrica de loja em shopping: documentos, normas e etapas
 URL: https://eletricistaemvitoria.com.br/blog/obra-eletrica-loja-shopping/
@@ -1045,8 +1233,8 @@ Visita, troca de tomada, urgência à noite, material e responsabilidade técnic
 
 ## Quanto custa instalar carregador de carro elétrico em casa? O que entra no orçamento
 URL: https://eletricistaemvitoria.com.br/blog/quanto-custa-instalar-carregador-carro-eletrico-em-casa/
-Publicado em 2026-11-11, atualizado em 2026-11-11.
-Por equipe Elétrica Conexão Vix · 11 de novembro de 2026 · 6 min de leitura
+Publicado em 2026-11-11, atualizado em 2026-12-22.
+Por equipe Elétrica Conexão Vix · 11 de novembro de 2026 · atualizado em 22 de dezembro de 2026 · 6 min de leitura
 Resposta rápida
 O custo varia porque cada instalação é diferente: distância do quadro até a vaga, capacidade da entrada de energia, potência do carregador, cabos, proteções e obras. Por isso a Conexão Vix não tem preço de tabela: o valor vem depois da avaliação do quadro e do local.
 
@@ -1060,7 +1248,7 @@ O custo varia porque cada instalação é diferente: distância do quadro até a
 - A mão de obra e a responsabilidade técnica: projeto, execução, testes e documento do serviço.
 
 ### Por que a distância e a capacidade pesam tanto
-O circuito do carregador precisa suportar corrente alta durante horas. Se a vaga fica longe do quadro, o cabo precisa ser mais longo e, quando a potência é maior, mais grosso. Se o quadro e a entrada de energia já estão no limite com chuveiro, forno e ar-condicionado, é preciso avaliar o que fazer antes de somar o carregador.
+O circuito do carregador precisa suportar corrente alta durante horas. Se a vaga fica longe do quadro, o cabo precisa ser mais longo e, quando a potência é maior, mais grosso. Se o quadro e a entrada de energia já estão no limite com chuveiro, forno e ar-condicionado, é preciso avaliar o que fazer antes de somar o carregador. Explicamos as saídas em meu quadro aguenta um wallbox?
 
 ### Casa ou condomínio
 Em casa, o caminho costuma ser mais direto. No condomínio, a instalação envolve a garagem do prédio: em geral é preciso comunicar o síndico, e o condomínio pode exigir projeto, responsável técnico e estudo de carga. Em alguns prédios, o custo dessa infraestrutura coletiva é discutido em assembleia. Veja o artigo sobre carregador de carro elétrico em condomínio.
@@ -1170,8 +1358,8 @@ Chuveiro que desarma o disjuntor quase sempre indica circuito subdimensionado (f
 
 ## Tempo de recarga do carro elétrico em casa: potência do wallbox, 7 kW e o que o quadro aguenta
 URL: https://eletricistaemvitoria.com.br/blog/tempo-de-recarga-carro-eletrico-wallbox-potencia/
-Publicado em 2026-11-11, atualizado em 2026-11-11.
-Por equipe Elétrica Conexão Vix · 11 de novembro de 2026 · 6 min de leitura
+Publicado em 2026-11-11, atualizado em 2026-12-22.
+Por equipe Elétrica Conexão Vix · 11 de novembro de 2026 · atualizado em 22 de dezembro de 2026 · 6 min de leitura
 Resposta rápida
 O tempo de recarga é a energia que falta na bateria (kWh) dividida pela potência do carregador (kW), mais as perdas. Num wallbox de 7 kW, uma carga completa leva algumas horas e cabe numa noite. Potências maiores exigem cabos mais grossos e uma entrada de energia compatível.
 
@@ -1192,6 +1380,7 @@ Não basta o carregador ser potente: a instalação toda precisa suportar a carg
 - A bitola dos cabos e o comprimento do circuito até a vaga.
 - Se potências maiores exigem uma alimentação compatível (como a trifásica).
 - O estado do quadro, das proteções e do aterramento.
+Se a conta não fechar, veja quando pedir aumento de carga à EDP e como evitar.
 
 ### Quando carregar e quanto custa a energia
 O custo de cada recarga é a energia consumida em kWh multiplicada pela tarifa da distribuidora. Como o carregamento em casa costuma ser longo, muita gente aproveita a noite. Consulte as condições e tarifas da sua distribuidora de energia.
@@ -1279,3 +1468,74 @@ Lâmpada piscando, tomada quente, cheiro de queimado ou disjuntor desarmando? Ve
 
 ### Chuveiro desarmando o disjuntor: causas e o que fazer
 Chuveiro que desarma o disjuntor quase sempre indica circuito subdimensionado (fio fino ou disjuntor incompatível com a potência), conexão com mau contato ou fuga de corrente detectada pelo DR. Trocar só o disjuntor por um maior, sem trocar o fio, aumenta o risco de incêndio.
+
+## Meu quadro aguenta um wallbox? Quando pedir aumento de carga à EDP no ES
+URL: https://eletricistaemvitoria.com.br/blog/wallbox-aumento-de-carga-edp-quadro-aguenta/
+Publicado em 2026-12-22, atualizado em 2026-12-22.
+Por equipe Elétrica Conexão Vix · 22 de dezembro de 2026 · 6 min de leitura
+Resposta rápida
+Um wallbox de 7 kW puxa cerca de 32 A em 220 V por horas. Se essa corrente, somada a chuveiro, forno e ar-condicionado, passa do disjuntor geral, há três saídas: limitar a corrente do wallbox, usar controle automático de carga ou pedir aumento de carga à EDP. Casa com uma só fase precisa mudar a ligação.
+
+### A conta que decide
+O chuveiro é potente, mas fica ligado por minutos. O wallbox fica por horas, e por isso entra na conta com 100% da potência. Veja um exemplo de casa com duas fases e disjuntor geral de 50 A:
+- wallbox de 7 kW em 220 V: 32 A;
+- chuveiro de 5.500 W em 220 V: 25 A;
+- soma: 57 A, acima dos 50 A do disjuntor geral.
+Nesse caso, um banho durante a recarga pode desligar a casa inteira. Trocar o disjuntor geral por um maior, por conta própria, não resolve: ele precisa combinar com os cabos de entrada e com a categoria contratada na EDP.
+
+### Descubra o tipo de ligação da sua casa
+Conte os polos do disjuntor geral, perto do medidor. Um polo indica uma fase; dois, duas fases; três, três fases.
+Limites do padrão técnico PT.DT.PDN.00061, versão 12. Confirme a versão em vigor com a EDP antes da obra.
+
+### Três formas de evitar o aumento de carga
+- Limitar a corrente do wallbox. Muitos modelos podem ser configurados em 16 A pelo instalador. São 3,5 kW: em 8 horas de noite, cerca de 25 kWh vão para a bateria.
+- Programar o horário. Carregar de madrugada foge do chuveiro e do forno. Ajuda, mas depende de disciplina e não substitui a proteção.
+- Usar controle automático de carga. Um medidor no quadro lê o consumo da casa e o wallbox reduz a potência quando algo pesado liga. É preciso um modelo compatível.
+
+### Quando o aumento de carga é necessário
+- A casa tem uma só fase.
+- A carga instalada, já com o wallbox, passa do limite da sua categoria.
+- Você quer um wallbox trifásico, de 11 kW ou 22 kW.
+- Vai carregar dois carros ao mesmo tempo, sem controle de carga.
+
+### Como funciona o pedido na EDP
+- Levantamento: o eletricista soma as cargas da casa e define a nova categoria.
+- Pedido à EDP: o aumento acima do limite da categoria precisa ser submetido antes à distribuidora.
+- Registro do carregador: o padrão da EDP para veículos elétricos pede comunicação prévia quando há ligação nova, mudança de carga ou de tensão, com formulário próprio da estação de recarga.
+- Adequação do padrão: caixa, cabos de entrada, disjuntor e aterramento seguem o modelo da distribuidora.
+- Circuito do wallbox: depois da entrada pronta, instalamos o circuito exclusivo, com disjuntor, DR e DPS.
+Da medição para dentro, a responsabilidade pela instalação é do morador. Por isso, vale fazer a avaliação antes de comprar o equipamento. Veja também o que entra no orçamento do carregador.
+
+### E em apartamento?
+Além da carga da sua unidade, conta a capacidade do prédio: transformador, cabos e quadros. Um carregador costuma caber; vinte ao mesmo tempo pedem controle de carga coletivo. As regras de segurança estão em NT 23 dos Bombeiros do ES.
+Descubra se a sua casa aguenta um wallbox. Mande fotos do quadro, do disjuntor geral e do medidor.
+
+### Perguntas frequentes
+
+P: Preciso avisar a EDP para instalar um wallbox?
+O padrão da EDP pede comunicação prévia quando há ligação nova, aumento ou redução de carga ou mudança de tensão. Se a carga instalada passar do limite da sua categoria, o pedido é obrigatório antes da obra.
+
+P: Casa monofásica pode ter wallbox de 7 kW?
+Na rede 127/220 V, não do jeito que está, porque uma fase entrega só 127 V. É preciso pedir a mudança para ligação bifásica ou trifásica.
+
+P: Posso só trocar o disjuntor geral por um maior?
+Não. O disjuntor protege os cabos. Aumentar o disjuntor sem adequar os cabos e a categoria na EDP cria risco de incêndio.
+
+P: Wallbox precisa de energia trifásica?
+O de 7 kW, não: ele funciona em 220 V com duas fases. Os modelos de 11 kW e 22 kW costumam exigir ligação trifásica, e o carro precisa aceitar essa potência.
+
+### Fontes
+- Fornecimento em baixa tensão, PT.DT.PDN.00061, EDP Espírito Santo (PDF)
+- Estações de recarga de veículos elétricos, PT.DT.PDN.03.14.019, EDP (PDF)
+- Carregador veicular: potências, demanda e controle de carga, Luvik
+
+### Outros artigos
+
+### Instalar tomada para carregar carro elétrico: 20 A, industrial de 32 A e o que muda no circuito
+Vai instalar tomada para carregar carro elétrico? Veja a diferença entre 20 A e industrial de 32 A, o circuito certo e quando a tomada não é aceita.
+
+### Quanto custa instalar carregador de carro elétrico em casa? O que entra no orçamento
+O que faz o preço da instalação de carregador de carro elétrico mudar: distância do quadro, potência, cabos, proteções, obra e condomínio. Veja como pedir um orçamento certo.
+
+### Tempo de recarga do carro elétrico em casa: potência do wallbox, 7 kW e o que o quadro aguenta
+Quanto tempo leva para carregar um carro elétrico em casa? Veja a conta do tempo de recarga, as potências do wallbox e o que o quadro e a fiação precisam suportar.
